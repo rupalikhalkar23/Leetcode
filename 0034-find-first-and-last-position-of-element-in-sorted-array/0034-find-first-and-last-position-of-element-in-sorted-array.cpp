@@ -5,7 +5,7 @@ public:
         int low =0;
         int n = nums.size();
         int high =n-1;
-        int first =-1;
+        int first=-1;
         while(low <=high)
         {
             int mid = (low+high)/2;
