@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rupalikhalkar23/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0771-jewels-and-stones](https://github.com/rupalikhalkar23/Leetcode/tree/master/0771-jewels-and-stones) |
+| [1759-count-number-of-homogenous-substrings](https://github.com/rupalikhalkar23/Leetcode/tree/master/1759-count-number-of-homogenous-substrings) |
 ## Sliding Window
 |  |
 | ------- |
@@ -32,4 +33,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/rupalikhalkar23/Leetcode/tree/master/0074-search-a-2d-matrix) |
+## Math
+|  |
+| ------- |
+| [1759-count-number-of-homogenous-substrings](https://github.com/rupalikhalkar23/Leetcode/tree/master/1759-count-number-of-homogenous-substrings) |
 <!---LeetCode Topics End-->
