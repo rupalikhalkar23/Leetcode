@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rupalikhalkar23/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/rupalikhalkar23/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0137-single-number-ii](https://github.com/rupalikhalkar23/Leetcode/tree/master/0137-single-number-ii) |
 | [0904-fruit-into-baskets](https://github.com/rupalikhalkar23/Leetcode/tree/master/0904-fruit-into-baskets) |
 ## Binary Search
 |  |
@@ -37,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1759-count-number-of-homogenous-substrings](https://github.com/rupalikhalkar23/Leetcode/tree/master/1759-count-number-of-homogenous-substrings) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0137-single-number-ii](https://github.com/rupalikhalkar23/Leetcode/tree/master/0137-single-number-ii) |
 <!---LeetCode Topics End-->
