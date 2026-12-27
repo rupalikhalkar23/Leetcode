@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/rupalikhalkar23/Leetcode/tree/master/0137-single-number-ii) |
 | [0860-lemonade-change](https://github.com/rupalikhalkar23/Leetcode/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/rupalikhalkar23/Leetcode/tree/master/0904-fruit-into-baskets) |
+| [0905-sort-array-by-parity](https://github.com/rupalikhalkar23/Leetcode/tree/master/0905-sort-array-by-parity) |
 ## Binary Search
 |  |
 | ------- |
@@ -47,4 +48,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0860-lemonade-change](https://github.com/rupalikhalkar23/Leetcode/tree/master/0860-lemonade-change) |
+## Two Pointers
+|  |
+| ------- |
+| [0905-sort-array-by-parity](https://github.com/rupalikhalkar23/Leetcode/tree/master/0905-sort-array-by-parity) |
+## Sorting
+|  |
+| ------- |
+| [0905-sort-array-by-parity](https://github.com/rupalikhalkar23/Leetcode/tree/master/0905-sort-array-by-parity) |
 <!---LeetCode Topics End-->
