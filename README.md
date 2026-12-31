@@ -9,12 +9,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/rupalikhalkar23/Leetcode/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/rupalikhalkar23/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1207-unique-number-of-occurrences](https://github.com/rupalikhalkar23/Leetcode/tree/master/1207-unique-number-of-occurrences) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rupalikhalkar23/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rupalikhalkar23/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0771-jewels-and-stones](https://github.com/rupalikhalkar23/Leetcode/tree/master/0771-jewels-and-stones) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/rupalikhalkar23/Leetcode/tree/master/1759-count-number-of-homogenous-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rupalikhalkar23/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
