@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rupalikhalkar23/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/rupalikhalkar23/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0137-single-number-ii](https://github.com/rupalikhalkar23/Leetcode/tree/master/0137-single-number-ii) |
+| [0204-count-primes](https://github.com/rupalikhalkar23/Leetcode/tree/master/0204-count-primes) |
 | [0525-contiguous-array](https://github.com/rupalikhalkar23/Leetcode/tree/master/0525-contiguous-array) |
 | [0860-lemonade-change](https://github.com/rupalikhalkar23/Leetcode/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/rupalikhalkar23/Leetcode/tree/master/0904-fruit-into-baskets) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/rupalikhalkar23/Leetcode/tree/master/0204-count-primes) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/rupalikhalkar23/Leetcode/tree/master/1759-count-number-of-homogenous-substrings) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/rupalikhalkar23/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Bit Manipulation
@@ -67,4 +69,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0525-contiguous-array](https://github.com/rupalikhalkar23/Leetcode/tree/master/0525-contiguous-array) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rupalikhalkar23/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rupalikhalkar23/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rupalikhalkar23/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rupalikhalkar23/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rupalikhalkar23/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
