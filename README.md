@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/rupalikhalkar23/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/rupalikhalkar23/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1207-unique-number-of-occurrences](https://github.com/rupalikhalkar23/Leetcode/tree/master/1207-unique-number-of-occurrences) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/rupalikhalkar23/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Binary Search
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/rupalikhalkar23/Leetcode/tree/master/0204-count-primes) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/rupalikhalkar23/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/rupalikhalkar23/Leetcode/tree/master/1759-count-number-of-homogenous-substrings) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/rupalikhalkar23/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Bit Manipulation
